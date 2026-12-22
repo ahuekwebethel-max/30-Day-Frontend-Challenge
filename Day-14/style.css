@@ -1,0 +1,94 @@
+/* General styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #0b2a6b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #0b2a6b;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    position: sticky;
+top: 0;
+z-index: 100;
+}
+
+/* Sections */
+section {
+    min-height: 400px;
+    padding: 40px;
+    margin: 20px;
+    background-color: white;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0b2a6b;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.practice-box {
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    width: 200px;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+.card {
+    position: relative;
+    background-color: white;
+    padding: 30px;
+    margin: 40px;
+    width: 250px;
+    border: 2px solid #0b2a6b;
+    border-radius: 10px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.practice-box {
+    z-index: 10;
+}
+.overlap-box {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    width: 200px;
+    position: relative;
+    top: -40px;
+    left: 80px;
+    z-index: 5;
+}
